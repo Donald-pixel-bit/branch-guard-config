@@ -7,12 +7,9 @@ updates:
     day: "monday"
     time: "9:00"
   open-pull-requests-limit: 5
-  commit-message: 
-    prefix: "deps"
-    include: "scope"
   labels:
-  - "dependencies"
-  - "automated"
+  -"dependencies"
+  -"automated"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -20,5 +17,4 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 3
-    commit-message:
-      prefix: "ci-deps"
+    
