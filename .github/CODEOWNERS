@@ -1,0 +1,10 @@
+# Global default owner for all repository files
+* @Donald-pixel-bit
+
+# Security and dependency configuration ownership
+/.github/dependabot.yml @Donald-pixel-bit
+/SECURITY.md @Donald-pixel-bit
+
+# Core API and database schema changes
+/src/api/ @Donald-pixel-bit
+/db/migrations/ @Donald-pixel-bit
